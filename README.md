@@ -9,3 +9,5 @@
 - [Шутка 02](jokes/day-02.md)
 
 - [Шутка 03](jokes/day-03.md)
+
+- [Шутка 04](jokes/day-04.md)

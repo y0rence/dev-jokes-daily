@@ -11,3 +11,5 @@
 - [Шутка 03](jokes/day-03.md)
 
 - [Шутка 04](jokes/day-04.md)
+
+- [Шутка 05](jokes/day-05.md)

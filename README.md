@@ -17,3 +17,5 @@
 - [Шутка 06](jokes/day-06.md)
 
 - [Шутка 07](jokes/day-07.md)
+
+- [Шутка 08](jokes/day-08.md)
